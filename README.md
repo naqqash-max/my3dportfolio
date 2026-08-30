@@ -12,7 +12,7 @@ An immersive, AI-powered **3D portfolio** built with React, Three.js, and the Ge
 
 ## 🔗 Live Demo
 
-👉 [naqqash3dweb](naqqash3dweb.vercel.app)
+👉 [naqqash3dweb](portfolionaqqash.vercel.app)
 
 ---
 
